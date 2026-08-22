@@ -13,4 +13,9 @@ print("Olá mundo!")
 ```
 
 CLS: apagar terminal
+venv = isola bibliotecas e frameworks do restante do pc
+python -m venv .venv
+.venv/Scripts/activate
+pip install = instalar qualquer coisa no python
+pip install flask flask-cors
 
